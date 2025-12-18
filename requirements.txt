@@ -1,0 +1,8 @@
+langchain
+langchain-ollama
+langgraph
+pydantic
+streamlit
+sqlmodel
+faiss-cpu
+python-dotenv
