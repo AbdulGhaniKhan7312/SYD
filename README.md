@@ -29,9 +29,9 @@ The workflow is orchestrated as a directed graph to ensure high-quality, structu
 ### 1. Prerequisites
 * Install [Ollama](https://ollama.com/)
 * Pull the Llama 3 model:
-  ```bash
-  ollama pull llama3
-  ```
+```bash
+ollama pull llama3
+```
 
 ## Installation
 
